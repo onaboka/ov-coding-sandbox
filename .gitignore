@@ -1,0 +1,13 @@
+# PHP
+/php/vendor/
+/php/composer.lock
+/php/.phpunit.cache/
+
+# Java
+/java/target/
+
+# Editors and OS
+.idea/
+.vscode/
+*.iml
+.DS_Store

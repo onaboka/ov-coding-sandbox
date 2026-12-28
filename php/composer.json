@@ -1,0 +1,24 @@
+{
+    "name": "sandbox/ov-coding-sandbox",
+    "description": "Design patterns and algorithms in PHP",
+    "type": "project",
+    "require": {
+        "php": ">=8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Sandbox\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Sandbox\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit"
+    }
+}
