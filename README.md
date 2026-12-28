@@ -1,5 +1,11 @@
 # ov-coding-sandbox
 
+![PHP 8.2+](https://img.shields.io/badge/PHP-8.2+-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Java 21+](https://img.shields.io/badge/Java-21+-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+[![PHP tests](https://github.com/onaboka/ov-coding-sandbox/actions/workflows/php.yml/badge.svg)](https://github.com/onaboka/ov-coding-sandbox/actions/workflows/php.yml)
+[![Java tests](https://github.com/onaboka/ov-coding-sandbox/actions/workflows/java.yml/badge.svg)](https://github.com/onaboka/ov-coding-sandbox/actions/workflows/java.yml)
+
 A learning repository for design patterns and LeetCode algorithms.
 Each example is written in both PHP and Java, with the same behavior and tests.
 
